@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Address Book List</title>
+</head>
+<body>
+<h1>Address Book List</h1>
+
+<div th:each="addressBook : ${addressBooks}">
+    <p>
+        <a th:href="@{/addressbooks/{id}(id=${addressBook.id})}"
+           th:text="'Address Book ' + ${addressBook.id}">Address Book</a>
+    </p>
+</div>
+</body>
+</html>

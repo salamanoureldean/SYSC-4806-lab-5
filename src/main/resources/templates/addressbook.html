@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Address Book</title>
+</head>
+<body>
+<h1 th:text="'Address Book ' + ${addressBook.id}"></h1>
+
+<div th:each="buddy : ${buddies}">
+    <p>
+        <span th:text="${buddy.name}"></span> -
+        <span th:text="${buddy.number}"></span>
+    </p>
+</div>
+</body>
+</html>
