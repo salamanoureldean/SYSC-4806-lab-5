@@ -78,6 +78,10 @@ public class AddressBook {
         return null;
     }
 
+    public void setBuddies(List<BuddyInfo> buddyList) {
+        this.buddyList = buddyList;
+    }
+
     @Override
     public String toString() {
         StringBuilder sb = new StringBuilder();
